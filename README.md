@@ -2,12 +2,6 @@
 
 ### Data, Machine Learning, Deep Learning and AI Engineering, the long way round
 
-*by Gonzalo L. Romero (DeepRat)*
-
-<p align="center">
-  <img src="assets/cover.jpg" alt="An orange octopus at a desk late at night, surrounded by books on machine learning, deep learning and security, a laptop, a notebook with a reinforcement learning diagram, and a mug that says learn, code, repeat" width="480">
-</p>
-
 ---
 
 Every week somebody on the internet promises to turn you into an "AI Engineer" in six weeks. You watch the videos, you copy the notebook, you call `model.fit()`, you get 97% accuracy on a dataset that has been solved since before you were born, and you put "AI" on your CV. Then you get your first real job, somebody hands you a table with 400 million rows, a label that is wrong 8% of the time, a latency budget of 50 ms and a security team that wants to know why your chatbot just emailed the customer database to a stranger. And the six-week course has nothing to say about any of that.
