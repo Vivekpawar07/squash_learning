@@ -86,12 +86,4 @@ Labs from Part IV onward that train on this course's own text, or search it, rea
 
 [STATUS.md](STATUS.md) is generated from the repository and shows, module by module, how many lessons and labs exist. Finished means: lessons written, labs passing in CI, exercises answered.
 
-## License and contributions
-
-This course is free, and it stays free. It's licensed under [Creative Commons Attribution-NonCommercial 4.0](LICENSE) (CC BY-NC 4.0): copy it, share it, translate it, teach from it, build on it, as long as you credit me by name (Gonzalo L. Romero, DeepRat) with a link back here, say what you changed, and don't make money with it. No paid courses repackaging these lessons, no paywalled "bootcamps", no selling the labs. If you want to use it in a way that makes money, ask first. The [LICENSE](LICENSE) file has the legal text, which is what actually applies.
-
-Found a bug, a wrong derivation, a broken link, a lab that doesn't run on your machine? Open an issue. I'd rather be corrected than be wrong in public for years. Pull requests that fix errors are welcome. Pull requests that "improve the tone" will be closed with a smile.
-
----
-
 *"It's not magic. It's linear algebra, a lot of electricity, and somebody who read the error message."*
